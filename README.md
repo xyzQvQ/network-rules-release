@@ -6,6 +6,7 @@
 |---|---|---|
 | 拦截 | [reject](clash/reject.yaml) | [reject](shadowrocket/reject.list) |
 | 代理 | [proxy](clash/proxy.yaml) | [proxy](shadowrocket/proxy.list) |
+| 代理正则 | [proxy-patterns](clash/proxy-patterns.yaml) | 兼容项合并在 proxy.list |
 | 直连 | [direct](clash/direct.yaml) | [direct](shadowrocket/direct.list) |
 | 仅供 DNS 选路 | [dns-only](clash/dns-only.yaml) | 不适用 |
 
@@ -24,3 +25,7 @@
 - 拦截条件来自 [Loyalsoldier 历史版本](https://github.com/Loyalsoldier/clash-rules/blob/1feb568f137194b1ed4924f00500e5b5025b48f1/reject.txt)。
 - 代理历史条件经 [MetaCubeX](https://github.com/MetaCubeX/meta-rules-dat/tree/993893eadac30eff36f70c6f63951d02c2c1028a)、[V2Fly 公共域名](https://github.com/v2fly/domain-list-community/tree/430e05f7eec645d5c54ef4c7a78a63d4f722e5ca/data)、[Yandex 分类](https://github.com/v2fly/domain-list-community/blob/3895d9a3a76de2c1598a10c5fefc38e3481117fa/data/yandex)及 [GFWList](https://github.com/gfwlist/gfwlist/blob/d7a1bfde95104c5e97840e8cfca2760bf0c7c3ab/gfwlist.txt)核对。原始许可见 [V2Fly MIT](LICENSE-V2Fly) 与 [GFWList LGPL](COPYING-GFWList)。
 - 小火箭代理表末尾另含 29 个普通域名条件及 400 个通配条件，来自对公开 GeoSite 正则的适配。该部分以可编辑的明文保留。
+
+## 代理正则 · 2026-12-17
+
+proxy-patterns.yaml 使用 classical 格式，供连接和 DNS 共用。合并表达式来自已核对的 151 条代理正则，其中 149 条与清单所列 GeoSite 完全相同，2 条沿用原有兼容写法。小火箭继续使用现有通配和域名适配，不直接加载此文件。
