@@ -6,13 +6,12 @@
 |---|---|---|
 | 拦截 | [reject](clash/reject.mrs) | [reject](shadowrocket/reject.list) |
 | 代理 | [proxy](clash/proxy.mrs) | [proxy](shadowrocket/proxy.list) |
-| 直连 | [direct](clash/direct.mrs) | [direct](shadowrocket/direct.list) |
 
-直连表为小范围公共服务白名单。上游新增或移除不保证自动进入正式版本。未通过检查时继续提供已发布版本。
+直连由客户端自行配置。请移除旧版直连库的下载、匹配及 DNS 引用。拒绝优先于普通业务，代理补充未命中的域名。
 
 ## 来源及许可
 
-通用域名取自 [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) 的 direct、proxy、reject 及 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 geolocation-!cn 普通域名。保留原作者及各上游贡献者的权利和署名。2026-12-17 起由此项目筛选、合并、去重和转换格式。上游版本见版本清单。
+通用域名取自 [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) 的 proxy、reject 及 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 geolocation-!cn 普通域名。保留原作者及各上游贡献者的权利和署名。2026-12-17 起由此项目筛选、合并、去重和转换格式。上游版本见版本清单。
 
 按 [GPL-3.0](LICENSE) 提供，无担保。shadowrocket 目录中的 .list 是同一套条件的完整可编辑文本。DOMAIN 对应精确主机，DOMAIN-SUFFIX 对应根域和子域。将前者转为主机名、后者转为 +. 加域名，每行一项，用 Mihomo v1.19.35 的 convert-ruleset domain text 命令可生成相同的 MRS 文件。
 
@@ -23,12 +22,6 @@
 - 拦截条件来自 [Loyalsoldier 历史版本](https://github.com/Loyalsoldier/clash-rules/blob/1feb568f137194b1ed4924f00500e5b5025b48f1/reject.txt)。
 - 代理历史条件经 [MetaCubeX](https://github.com/MetaCubeX/meta-rules-dat/tree/993893eadac30eff36f70c6f63951d02c2c1028a)、[V2Fly 公共域名](https://github.com/v2fly/domain-list-community/tree/430e05f7eec645d5c54ef4c7a78a63d4f722e5ca/data)、[Yandex 分类](https://github.com/v2fly/domain-list-community/blob/3895d9a3a76de2c1598a10c5fefc38e3481117fa/data/yandex)及 [GFWList](https://github.com/gfwlist/gfwlist/blob/d7a1bfde95104c5e97840e8cfca2760bf0c7c3ab/gfwlist.txt)核对。原始许可见 [V2Fly MIT](LICENSE-V2Fly) 与 [GFWList LGPL](COPYING-GFWList)。
 
+## 更新
 
-## 三库版本 · 2026-12-17
-
-两端当前只提供 direct、proxy、reject 三类域名表，域名及匹配类型逐条一致。旧版的独立 DNS 表和代理正则表已停用，手机代理表的旧兼容条目也已移除。请同步使用新版客户端配置，旧配置引用的已停用文件将无法刷新。
-
-
-## 二进制版 · 2026-12-17
-
-Clash 三库使用 type 为 http、behavior 为 domain、format 为 mrs 的规则提供者。请同时更新 URL 与缓存文件名，旧 YAML 地址已停用。小火箭仍用原 .list 地址。每日检查按北京时间 06:23 计划执行，未经审核的变更不进入发布库。
+Clash 使用域名型 MRS，Shadowrocket 使用 .list。计划每天北京时间 06:23 核对上游。独立的代理和拒绝新增项经校验后发布。范围冲突和撤销保护单独审核，未确认前保留原有条件。客户端可每 24 小时检查更新。
