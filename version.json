@@ -1,22 +1,17 @@
 {
   "counts": {
     "direct": 16,
-    "dns": 108607,
     "proxy": 26774,
-    "proxy_patterns": 151,
     "reject": 213157
   },
   "files": {
     "clash/direct.yaml": "b9f70fac84546228f085b6f25f0f6270363d0446233136b42df919875fedc4d2",
-    "clash/dns-only.yaml": "d8d286b051e70c9da2ac98f2c8512b780f8a96ea35f955f977a050f61c4f0cb5",
-    "clash/proxy-patterns.yaml": "ddb64651f4ee3a711360e47ac6c16da0b9891fec1bd163a0c395dc5f34767db5",
     "clash/proxy.yaml": "cd182cc23a6d0791d1bc76d349a44198705eafe2277b6fc8e22dc335a224dd6c",
     "clash/reject.yaml": "7b5e29ea5be5abb31191a7fce83efcbad1ffc9bb2ae759fb9bcbbfcf4a23594e",
     "shadowrocket/direct.list": "bc33f6055aa3d4d9c686492862d17bed1531d0f65c2e7fa18a031c964de87c96",
-    "shadowrocket/proxy.list": "7c228889f017339c4aba4be5c7a9eea0fdfe8938c56cce060d42fa2051804c66",
+    "shadowrocket/proxy.list": "d0547eecc7f55ba07d3a2654a655d23d66d4d047420aa66c8d77fb24f789bcbe",
     "shadowrocket/reject.list": "386134e2179fff7b2a2beb3ec33679df655725967209c9dff68507484e1797f4"
   },
-  "phone_compatibility": 429,
   "retained_sources": {
     "gfw": "d7a1bfde95104c5e97840e8cfca2760bf0c7c3ab",
     "loyal": "1feb568f137194b1ed4924f00500e5b5025b48f1",
