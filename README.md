@@ -15,4 +15,12 @@
 
 通用域名取自 [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) 的 direct、proxy、reject 及 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 geolocation-!cn 普通域名。保留原作者及各上游贡献者的权利和署名。2026-12-17 起由此项目筛选、合并、去重和转换格式。上游版本见版本清单。
 
-按 [GPL-3.0](LICENSE) 提供，无担保。clash 目录的可编辑纯文本是完整域名源表，前缀 +. 表示包含根域和子域。小火箭文件为同一源表逐行转换，带此前缀的行移除前缀并加 DOMAIN-SUFFIX,，其余行加 DOMAIN,。不引入其他域名。
+按 [GPL-3.0](LICENSE) 提供，无担保。clash 目录的可编辑纯文本是完整域名源表，前缀 +. 表示包含根域和子域。小火箭文件的共同部分为同一源表逐行转换，带此前缀的行移除前缀并加 DOMAIN-SUFFIX,，其余行加 DOMAIN,。平台专用部分见下节。
+
+## 历史保留和平台适配 · 2026-12-17
+
+历史条件已合入对应主表。保留拦截不代表对网站当前用途作出判断。代理覆盖也不表示网站归属于特定公司。旧条目仅在审核后淘汰。
+
+- 拦截条件来自 [Loyalsoldier 历史版本](https://github.com/Loyalsoldier/clash-rules/blob/1feb568f137194b1ed4924f00500e5b5025b48f1/reject.txt)。
+- 代理历史条件经 [MetaCubeX](https://github.com/MetaCubeX/meta-rules-dat/tree/993893eadac30eff36f70c6f63951d02c2c1028a)、[V2Fly 公共域名](https://github.com/v2fly/domain-list-community/tree/430e05f7eec645d5c54ef4c7a78a63d4f722e5ca/data)、[Yandex 分类](https://github.com/v2fly/domain-list-community/blob/3895d9a3a76de2c1598a10c5fefc38e3481117fa/data/yandex)及 [GFWList](https://github.com/gfwlist/gfwlist/blob/d7a1bfde95104c5e97840e8cfca2760bf0c7c3ab/gfwlist.txt)核对。原始许可见 [V2Fly MIT](LICENSE-V2Fly) 与 [GFWList LGPL](COPYING-GFWList)。
+- 小火箭代理表末尾另含 29 个普通域名条件及 400 个通配条件，来自对公开 GeoSite 正则的适配。该部分以可编辑的明文保留。
