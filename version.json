@@ -1,13 +1,14 @@
 {
+  "converter": "mihomo v1.19.35",
   "counts": {
     "direct": 16,
     "proxy": 26774,
     "reject": 213157
   },
   "files": {
-    "clash/direct.yaml": "b9f70fac84546228f085b6f25f0f6270363d0446233136b42df919875fedc4d2",
-    "clash/proxy.yaml": "cd182cc23a6d0791d1bc76d349a44198705eafe2277b6fc8e22dc335a224dd6c",
-    "clash/reject.yaml": "7b5e29ea5be5abb31191a7fce83efcbad1ffc9bb2ae759fb9bcbbfcf4a23594e",
+    "clash/direct.mrs": "916774cddef5db276f634fcde605105038d85b3996bb3fd45c6f8d7e6ed93c46",
+    "clash/proxy.mrs": "9806d2a8e25f6fbbf254413da384e254104ee635068304da6058963a6ace6308",
+    "clash/reject.mrs": "ebee155600c6f9477a419ec157472ac0d0c5da2e6dfcc1a08cf87b4c6b87f924",
     "shadowrocket/direct.list": "bc33f6055aa3d4d9c686492862d17bed1531d0f65c2e7fa18a031c964de87c96",
     "shadowrocket/proxy.list": "d0547eecc7f55ba07d3a2654a655d23d66d4d047420aa66c8d77fb24f789bcbe",
     "shadowrocket/reject.list": "386134e2179fff7b2a2beb3ec33679df655725967209c9dff68507484e1797f4"
@@ -19,7 +20,7 @@
     "v2": "430e05f7eec645d5c54ef4c7a78a63d4f722e5ca",
     "yandex": "3895d9a3a76de2c1598a10c5fefc38e3481117fa"
   },
-  "schema": 1,
+  "schema": 2,
   "sources": {
     "Loyalsoldier/clash-rules": "5997d44d26c1a1f505b545b8a4f24ace8b24c80b",
     "MetaCubeX/meta-rules-dat": "58e9d88210c19388870c70ec83ca00980492761e"
