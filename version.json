@@ -1,14 +1,14 @@
 {
   "converter": "mihomo v1.19.35",
   "counts": {
-    "proxy": 26856,
-    "reject": 214991
+    "proxy": 26886,
+    "reject": 215364
   },
   "files": {
-    "clash/proxy.mrs": "c238b2997beae8e35c0309cb368a32ed08ff8e2c5723bfc876b6b393111ce89e",
-    "clash/reject.mrs": "2e92460bf389ca692deb5a9f1e36f60ed86ef5c2c86cb0b2691a2942bfc11a4a",
-    "shadowrocket/proxy.list": "7c93eb96d83b0a60fb49037cd3724904d178a48d08c847b25ddd56f23f093ff3",
-    "shadowrocket/reject.list": "dc05c7ccd275aac5d726483265c0f8ec5c5110ffe1a14173d42cb6b0105d7c21"
+    "clash/proxy.mrs": "d32e60cc592209e0015caf5ea4eadc2f87271abb660ea502205ab8bd4202e2d0",
+    "clash/reject.mrs": "96d5a4bf3b6a0ff090a5764763abb2db43ff86841df92dd9d3859c32a4fe65ec",
+    "shadowrocket/proxy.list": "82cb37077ac4a15d01102090b6ac1219312b9aca8793d7e7a3e12dfea66ed0fe",
+    "shadowrocket/reject.list": "b02449e44240b5fa6d3cfff2e46f0a53281bb54dcc84f27fae42718432e61415"
   },
   "retained_sources": {
     "gfw": "d7a1bfde95104c5e97840e8cfca2760bf0c7c3ab",
@@ -19,7 +19,7 @@
   },
   "schema": 3,
   "sources": {
-    "Loyalsoldier/clash-rules": "5225aae3d75af52a2ae359eb7385d9967000900e",
-    "MetaCubeX/meta-rules-dat": "3fb74e1cd36cfcd3aa11a01ba60a6533899a20c8"
+    "Loyalsoldier/clash-rules": "b29f9d899d56cb7f1bc5b5009960873cca5cca8c",
+    "MetaCubeX/meta-rules-dat": "1e3306cd6e737c7c35c48d8c8297f9cb79d1fb8c"
   }
 }
