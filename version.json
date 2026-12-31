@@ -2,13 +2,13 @@
   "converter": "mihomo v1.19.35",
   "counts": {
     "proxy": 26959,
-    "reject": 221263
+    "reject": 222803
   },
   "files": {
     "clash/proxy.mrs": "7cd3284c6cbb6377a01caa196ac775c87638ac3bfe25d64e3e73f710b4e109a9",
-    "clash/reject.mrs": "f2418495e97c4c6b592848b244acf02803e4c3116c2f917508a3c2243c5ccbc4",
+    "clash/reject.mrs": "dc79a43015ea15faa75fc021583474e414ba233788d93df54d41425ebea22171",
     "shadowrocket/proxy.list": "805a9f1184672c8de6c5a3fa7b1fab8b8a1f114369ba10668b9f897d4ed13201",
-    "shadowrocket/reject.list": "48c47ecd243fb60ef18e5215dfa23733d5b0125a52d700ec771d52a948982e0d"
+    "shadowrocket/reject.list": "352958bf5aa6290045cc3876c2ab9f84c83f7d2cebae66e22a27042f02db3c95"
   },
   "retained_sources": {
     "gfw": "d7a1bfde95104c5e97840e8cfca2760bf0c7c3ab",
